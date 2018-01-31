@@ -1,5 +1,5 @@
 # Introduction
-Le projet Pims vise à réaliser une application de gestion des données personnelles pour des particuliers ou des indépendants. 
+Le projet Pims vise à réaliser une application de gestion des données personnelles pour des particuliers. 
 
 Les objectifs poursuivis sont :
 * Valider un ensemble de technologies et d'outils dans une approche open-source mais avec un regard de professionnel,
